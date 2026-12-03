@@ -1,0 +1,351 @@
+{
+ "recordedAt": "2026-12-03T03:41:51.537Z",
+ "from": "SOL",
+ "to": "Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU",
+ "amount": "2",
+ "calls": [
+  {
+   "url": "https://api.coingecko.com/api/v3/simple/price?ids=usd-coin&vs_currencies=usd,inr",
+   "method": "GET",
+   "status": 200,
+   "json": {
+    "usd-coin": {
+     "usd": 0.999423,
+     "inr": 92.91
+    }
+   }
+  },
+  {
+   "url": "https://solana-rpc.publicnode.com",
+   "method": "POST",
+   "body": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "getMultipleAccounts",
+    "params": [
+     [
+      "So11111111111111111111111111111111111111112",
+      "Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU"
+     ],
+     {
+      "encoding": "jsonParsed"
+     }
+    ]
+   },
+   "status": 200,
+   "json": {
+    "jsonrpc": "2.0",
+    "result": {
+     "context": {
+      "apiVersion": "4.4.2",
+      "slot": 476823818
+     },
+     "value": [
+      {
+       "data": {
+        "parsed": {
+         "info": {
+          "decimals": 9,
+          "freezeAuthority": null,
+          "isInitialized": true,
+          "mintAuthority": null,
+          "supply": "0"
+         },
+         "type": "mint"
+        },
+        "program": "spl-token",
+        "space": 82
+       },
+       "executable": false,
+       "lamports": 1937889364065,
+       "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+       "rentEpoch": 18446744073709552000,
+       "space": 82
+      },
+      {
+       "data": {
+        "parsed": {
+         "info": {
+          "decimals": 6,
+          "extensions": [
+           {
+            "extension": "metadataPointer",
+            "state": {
+             "authority": null,
+             "metadataAddress": "Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU"
+            }
+           },
+           {
+            "extension": "tokenMetadata",
+            "state": {
+             "additionalMetadata": [],
+             "mint": "Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU",
+             "name": "The Game Informer Vault",
+             "symbol": "VAULT",
+             "updateAuthority": null,
+             "uri": "https://ipfs.io/ipfs/bafkreidgczbynv3zbgxgkrbzj6kbeuuztqkx4lqw6wetitgtadnrybevty"
+            }
+           }
+          ],
+          "freezeAuthority": null,
+          "isInitialized": true,
+          "mintAuthority": null,
+          "supply": "1000000000000000"
+         },
+         "type": "mint"
+        },
+        "program": "spl-token-2022",
+        "space": 426
+       },
+       "executable": false,
+       "lamports": 3296160,
+       "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+       "rentEpoch": 18446744073709552000,
+       "space": 426
+      }
+     ]
+    },
+    "id": 1
+   }
+  },
+  {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU/pools?page=1",
+   "method": "GET",
+   "status": 200,
+   "json": {
+    "data": [
+     {
+      "id": "solana_AAz3y5wAjwyGXo5jnx4hVeNWtaMq3uD6yq6U5nudtJJG",
+      "type": "pool",
+      "attributes": {
+       "base_token_price_usd": "0.00002957164849",
+       "base_token_price_native_currency": "0.000000409666232521995",
+       "quote_token_price_usd": "71.191288806891509801305012528518745429265948153",
+       "quote_token_price_native_currency": "1.0",
+       "base_token_price_quote_token": "0.0000004096662325",
+       "quote_token_price_base_token": "2441011.53723064",
+       "address": "AAz3y5wAjwyGXo5jnx4hVeNWtaMq3uD6yq6U5nudtJJG",
+       "name": "VAULT / SOL",
+       "pool_created_at": "2026-12-03T03:35:30Z",
+       "token_price_usd": "0.00002957164849",
+       "fdv_usd": null,
+       "market_cap_usd": null,
+       "price_change_percentage": {
+        "m5": "-3.28",
+        "m15": "16.878",
+        "m30": "16.878",
+        "h1": "16.88",
+        "h6": "16.88",
+        "h24": "16.88"
+       },
+       "transactions": {
+        "m5": {
+         "buys": 307,
+         "sells": 59,
+         "buyers": 292,
+         "sellers": 40,
+         "unique_traders": 305
+        },
+        "m15": {
+         "buys": 1604,
+         "sells": 351,
+         "buyers": 1289,
+         "sellers": 63,
+         "unique_traders": 1289
+        },
+        "m30": {
+         "buys": 1604,
+         "sells": 351,
+         "buyers": 1289,
+         "sellers": 63,
+         "unique_traders": 1289
+        },
+        "h1": {
+         "buys": 1604,
+         "sells": 351,
+         "buyers": 1289,
+         "sellers": 63,
+         "unique_traders": 1289
+        },
+        "h6": {
+         "buys": 1604,
+         "sells": 351,
+         "buyers": 1289,
+         "sellers": 63,
+         "unique_traders": 1289
+        },
+        "h24": {
+         "buys": 1604,
+         "sells": 351,
+         "buyers": 1289,
+         "sellers": 63,
+         "unique_traders": 1289
+        }
+       },
+       "volume_usd": {
+        "m5": "6372.0178318439",
+        "m15": "48805.9073547943",
+        "m30": "48805.9073547943",
+        "h1": "48805.9073547943",
+        "h6": "48805.9073547943",
+        "h24": "48805.9073547943"
+       },
+       "reserve_in_usd": "21550.0867"
+      },
+      "relationships": {
+       "base_token": {
+        "data": {
+         "id": "solana_Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU",
+         "type": "token"
+        }
+       },
+       "quote_token": {
+        "data": {
+         "id": "solana_So11111111111111111111111111111111111111112",
+         "type": "token"
+        }
+       },
+       "dex": {
+        "data": {
+         "id": "pumpswap",
+         "type": "dex"
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "url": "https://api.geckoterminal.com/api/v2/simple/networks/solana/token_price/So11111111111111111111111111111111111111112,Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU?include_market_cap=true&include_24hr_vol=true&include_total_reserve_in_usd=true",
+   "method": "GET",
+   "status": 200,
+   "json": {
+    "data": {
+     "id": "1fbbaf91-f187-4b48-993e-9329140e4ff4",
+     "type": "simple_token_price",
+     "attributes": {
+      "token_prices": {
+       "Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU": "0.0000288671673373460090592531845457829205303731672854158521098188949",
+       "So11111111111111111111111111111111111111112": "70.918022663120999865274014841"
+      },
+      "market_cap_usd": {
+       "Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU": null,
+       "So11111111111111111111111111111111111111112": "987673581.7945597"
+      },
+      "h24_volume_usd": {
+       "Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU": "32572.3520812823",
+       "So11111111111111111111111111111111111111112": "2639847841.3987"
+      },
+      "total_reserve_in_usd": {
+       "Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU": "10189.58190130433872768675562",
+       "So11111111111111111111111111111111111111112": "16098498097.99372276852722510950793028587836417886695821791900312553234694546783173840099941829320613402714115348910257493129150644"
+      }
+     }
+    }
+   }
+  },
+  {
+   "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU/info",
+   "method": "GET",
+   "status": 200,
+   "json": {
+    "data": {
+     "id": "solana_Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU",
+     "type": "token",
+     "attributes": {
+      "address": "Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU",
+      "name": "The Game Informer Vault",
+      "symbol": "VAULT",
+      "decimals": 6,
+      "image_url": "https://assets.geckoterminal.com/uho23irl32zkvjsarcxkelq1z8yf",
+      "image": {
+       "thumb": "https://assets.geckoterminal.com/f9o3514x4eon7nwrz4h884xl2z2d",
+       "small": "https://assets.geckoterminal.com/m8nvxms6e61teg1gqizfqzs3caap",
+       "large": "https://assets.geckoterminal.com/uho23irl32zkvjsarcxkelq1z8yf"
+      },
+      "banner_image_url": null,
+      "coingecko_coin_id": null,
+      "websites": [
+       "https://www.ebay.com/itm/800994909685"
+      ],
+      "discord_url": null,
+      "farcaster_url": null,
+      "zora_url": null,
+      "telegram_handle": null,
+      "twitter_handle": "gamestop/status/2128250644490522650",
+      "description": null,
+      "gt_score": 20.805194805194805,
+      "gt_score_details": {
+       "pool": 54.286,
+       "transaction": 32,
+       "creation": 0,
+       "info": 60,
+       "holders": 31.25
+      },
+      "gt_verified": false,
+      "categories": [],
+      "gt_category_ids": [],
+      "holders": {
+       "count": null,
+       "distribution_percentage": null,
+       "last_updated": "2026-12-03T03:41:25Z"
+      },
+      "mint_authority": "no",
+      "freeze_authority": "no",
+      "is_honeypot": "unknown",
+      "is_nsfw": false,
+      "developer_address": "J45YhkxURZZLKuKQeVUgEoz6EmusWwoRrH7cYZbzodT8",
+      "developer_holding_percentage": "0.0"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=So11111111111111111111111111111111111111112&outputMint=Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU&amount=2000000000&slippageBps=50&restrictIntermediateTokens=true",
+   "method": "GET",
+   "status": 200,
+   "json": {
+    "inputMint": "So11111111111111111111111111111111111111112",
+    "inAmount": "2000000000",
+    "outputMint": "Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU",
+    "outAmount": "4855068929324",
+    "otherAmountThreshold": "4830793584678",
+    "swapMode": "ExactIn",
+    "slippageBps": 50,
+    "platformFee": null,
+    "priceImpactPct": "0.01146914871228330153947661",
+    "routePlan": [
+     {
+      "swapInfo": {
+       "ammKey": "AAz3y5wAjwyGXo5jnx4hVeNWtaMq3uD6yq6U5nudtJJG",
+       "label": "Pump.fun Amm",
+       "inputMint": "So11111111111111111111111111111111111111112",
+       "outputMint": "Fa2q4ez9hjqtNfMYEhYM7D8jJoP9Uvriy5ZeYBY88vfU",
+       "inAmount": "2000000000",
+       "outAmount": "4855068929324",
+       "updateContextSlot": "476823825"
+      },
+      "percent": 100,
+      "bps": null
+     }
+    ],
+    "contextSlot": 476823825,
+    "timeTaken": 0.000041475,
+    "swapUsdValue": "142.1140241919930",
+    "mostReliableAmmsQuoteReport": {
+     "info": {
+      "AAz3y5wAjwyGXo5jnx4hVeNWtaMq3uD6yq6U5nudtJJG": "4855068929324",
+      "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "Not used RG: FullLiquidIntermediate, contains ALT: true"
+     }
+    },
+    "longtailMarketQuoteReport": null,
+    "useIncurredSlippageForQuoting": null,
+    "useRewards": null,
+    "loadedLongtailToken": false,
+    "instructionVersion": null,
+    "transactionVersion": 0
+   }
+  }
+ ]
+}

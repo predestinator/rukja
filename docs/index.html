@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rukja: check a Solana swap before you sign</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%224%22 fill=%22%238bd3ff%22/%3E%3C/svg%3E">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Rukja <span class="sub">रुक जा</span></h1>
+    <p class="lede">Check a Solana swap before you sign it. Rukja compares the Jupiter quote with Coingecko's market price, reads the token's mint account on Solana, and tells you PASS, WARN or BLOCK. Every number links to where it came from.</p>
+  </header>
+
+  <form id="f" autocomplete="off">
+    <div class="row">
+      <label>You pay
+        <input name="from" value="SOL" spellcheck="false">
+      </label>
+      <label>Amount
+        <input name="amount" value="2" inputmode="decimal">
+      </label>
+      <button type="button" id="wallet" class="ghost" title="Read your SOL balance from Phantom or Solflare">Use wallet balance</button>
+    </div>
+    <label>You get <small>(symbol or mint address)</small>
+      <input name="to" value="BONK" spellcheck="false">
+    </label>
+    <div class="picks">
+      Try:
+      <button type="button" data-to="BONK">BONK</button>
+      <button type="button" data-to="WIF">WIF</button>
+      <button type="button" data-to="Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh">NVDAx (tokenized stock)</button>
+      <button type="button" data-to="USDC">USDC</button>
+      <button type="button" id="fresh">a token launched minutes ago</button>
+    </div>
+    <label class="check"><input type="checkbox" name="size" checked> Find the largest size inside my limits</label>
+    <details>
+      <summary>Limits</summary>
+      <div id="policy" class="grid"></div>
+    </details>
+    <button type="submit" id="go">Check swap</button>
+  </form>
+
+  <section id="out" hidden>
+    <div id="verdict"></div>
+    <div id="trade"></div>
+    <ol id="checks"></ol>
+    <div id="sizing"></div>
+    <div id="actions"></div>
+    <h3>Sources</h3>
+    <table id="sources"></table>
+  </section>
+
+  <footer>
+    <p>Price data provided by <a href="https://www.coingecko.com/en/api?utm_source=rukja&utm_medium=referral" target="_blank" rel="noopener">Coingecko</a>. On-chain data provided by <a href="https://www.geckoterminal.com?utm_source=rukja&utm_medium=referral" target="_blank" rel="noopener">GeckoTerminal</a>. Quotes by Jupiter. Mint data read from Solana mainnet.</p>
+    <p>Rukja does not sign or send anything. It is a check, not advice.</p>
+  </footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
