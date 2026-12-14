@@ -12,7 +12,7 @@ https://github.com/predestinator/rukja
 
 ## 2. Demo video (up to 3 minutes)
 
-<YouTube unlisted or Loom link for demo/rukja-demo.mp4>
+https://github.com/predestinator/rukja/releases/download/v1.0.0/rukja-demo.mp4 (1:57, no login). Replace with the YouTube/Loom/X link if the form rejects it.
 
 ## 3. Project name and one-line pitch
 
@@ -38,7 +38,7 @@ It works keyless out of the box and switches to the Demo or Analyst key (pro-api
 
 ## 6. Team members' X handles
 
-<Sahil's X handle>
+@hoiltepahu
 
 ## 7. Feedback on building with Coingecko API (optional)
 

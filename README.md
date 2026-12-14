@@ -18,6 +18,14 @@ Built for the Long Tail hackathon (Coingecko API x Superteam), Trading & Financi
 
 ![CLI and MCP](media/04-cli.png)
 
+## Demo
+
+A 1 minute 57 second screen recording with captions: a PASS on BONK, a WARN on a tokenized stock, a BLOCK on a token minutes old, then the CLI and the MCP tool.
+
+- Video: https://github.com/predestinator/rukja/releases/download/v1.0.0/rukja-demo.mp4 (release asset, no login needed)
+- Run it yourself in 30 seconds, no key and no install: `git clone https://github.com/predestinator/rukja && cd rukja && node bin/rukja.js check SOL BONK 2`
+- Web page: `npm run serve`, then open http://localhost:4321
+
 ## Why
 
 Long-tail tokens on Solana are where people lose money, and they lose it in a few repeat ways:
@@ -51,8 +59,6 @@ Web page:
 ```bash
 npm run serve        # then open http://localhost:4321
 ```
-
-Or open the hosted page: `https://predestinator.github.io/rukja/` (GitHub Pages from `docs/`).
 
 ### CLI
 
@@ -149,7 +155,7 @@ docs/             static web page (docs/lib is a copy of src, made by npm run bu
 test/             node:test suites and fixtures
 ```
 
-## Limits and honest caveats
+## Limits
 
 - Keyless Coingecko allows only a few calls a minute. One check uses three onchain calls and one price call. Use a key for anything beyond a few checks.
 - Jupiter's `priceImpactPct` is 0 on some routes (for example RFQ market makers). The quote-gap check against Coingecko catches what the impact number misses.
